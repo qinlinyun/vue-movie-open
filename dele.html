@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Clear LocalStorage</title>
+</head>
+<body>
+    <h1>清理LocalStorage数据</h1>
+    <script>
+        // 清除特定数据
+        localStorage.removeItem('users');
+        localStorage.removeItem('groups');
+        localStorage.removeItem('movies');
+        localStorage.removeItem('comments');
+        localStorage.removeItem('token');
+        
+        // 或者清除所有数据
+        // localStorage.clear();
+        
+        alert('LocalStorage已清理完成！');
+    </script>
+</body>
+</html>
